@@ -1,0 +1,12 @@
+{# templates/product/list.html.twig #}
+<h1>Liste des produits</h1>
+
+<ul>
+    {% for product in products %}
+        <li>
+            {{ product.name }} : {{ product.Unitprice }} €
+        </li>
+    {% else %}
+        <li>Aucun produit trouvé.</li>
+    {% endfor %}
+</ul>
